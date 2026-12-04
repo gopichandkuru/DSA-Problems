@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/gopichandkuru/DSA-Problems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/gopichandkuru/DSA-Problems/tree/master/0035-search-insert-position) |
+| [0229-majority-element-ii](https://github.com/gopichandkuru/DSA-Problems/tree/master/0229-majority-element-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -37,4 +38,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/gopichandkuru/DSA-Problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Hash Table
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/gopichandkuru/DSA-Problems/tree/master/0229-majority-element-ii) |
+## Sorting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/gopichandkuru/DSA-Problems/tree/master/0229-majority-element-ii) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/gopichandkuru/DSA-Problems/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/gopichandkuru/DSA-Problems/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
