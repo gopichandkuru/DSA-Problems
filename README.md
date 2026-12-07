@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/gopichandkuru/DSA-Problems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/gopichandkuru/DSA-Problems/tree/master/0035-search-insert-position) |
+| [0152-maximum-product-subarray](https://github.com/gopichandkuru/DSA-Problems/tree/master/0152-maximum-product-subarray) |
 | [0229-majority-element-ii](https://github.com/gopichandkuru/DSA-Problems/tree/master/0229-majority-element-ii) |
 ## Binary Search
 |  |
@@ -63,4 +64,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/gopichandkuru/DSA-Problems/tree/master/0069-sqrtx) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0152-maximum-product-subarray](https://github.com/gopichandkuru/DSA-Problems/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
