@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/gopichandkuru/DSA-Problems/tree/master/0035-search-insert-position) |
 | [0152-maximum-product-subarray](https://github.com/gopichandkuru/DSA-Problems/tree/master/0152-maximum-product-subarray) |
 | [0229-majority-element-ii](https://github.com/gopichandkuru/DSA-Problems/tree/master/0229-majority-element-ii) |
+| [0724-find-pivot-index](https://github.com/gopichandkuru/DSA-Problems/tree/master/0724-find-pivot-index) |
 ## Binary Search
 |  |
 | ------- |
@@ -68,4 +69,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/gopichandkuru/DSA-Problems/tree/master/0152-maximum-product-subarray) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/gopichandkuru/DSA-Problems/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
