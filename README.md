@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/gopichandkuru/DSA-Problems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/gopichandkuru/DSA-Problems/tree/master/0035-search-insert-position) |
 | [0152-maximum-product-subarray](https://github.com/gopichandkuru/DSA-Problems/tree/master/0152-maximum-product-subarray) |
+| [0204-count-primes](https://github.com/gopichandkuru/DSA-Problems/tree/master/0204-count-primes) |
 | [0229-majority-element-ii](https://github.com/gopichandkuru/DSA-Problems/tree/master/0229-majority-element-ii) |
 | [0724-find-pivot-index](https://github.com/gopichandkuru/DSA-Problems/tree/master/0724-find-pivot-index) |
 ## Binary Search
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/gopichandkuru/DSA-Problems/tree/master/0069-sqrtx) |
+| [0204-count-primes](https://github.com/gopichandkuru/DSA-Problems/tree/master/0204-count-primes) |
 | [1903-largest-odd-number-in-string](https://github.com/gopichandkuru/DSA-Problems/tree/master/1903-largest-odd-number-in-string) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/gopichandkuru/DSA-Problems/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Newton's Method
@@ -80,4 +82,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/gopichandkuru/DSA-Problems/tree/master/1903-largest-odd-number-in-string) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/gopichandkuru/DSA-Problems/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/gopichandkuru/DSA-Problems/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/gopichandkuru/DSA-Problems/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/gopichandkuru/DSA-Problems/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/gopichandkuru/DSA-Problems/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
