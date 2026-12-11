@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/gopichandkuru/DSA-Problems/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/gopichandkuru/DSA-Problems/tree/master/0204-count-primes) |
+| [0365-water-and-jug-problem](https://github.com/gopichandkuru/DSA-Problems/tree/master/0365-water-and-jug-problem) |
 | [1903-largest-odd-number-in-string](https://github.com/gopichandkuru/DSA-Problems/tree/master/1903-largest-odd-number-in-string) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/gopichandkuru/DSA-Problems/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2928-distribute-candies-among-children-i](https://github.com/gopichandkuru/DSA-Problems/tree/master/2928-distribute-candies-among-children-i) |
@@ -123,4 +124,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2928-distribute-candies-among-children-i](https://github.com/gopichandkuru/DSA-Problems/tree/master/2928-distribute-candies-among-children-i) |
+## Depth-First Search
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/gopichandkuru/DSA-Problems/tree/master/0365-water-and-jug-problem) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/gopichandkuru/DSA-Problems/tree/master/0365-water-and-jug-problem) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/gopichandkuru/DSA-Problems/tree/master/0365-water-and-jug-problem) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/gopichandkuru/DSA-Problems/tree/master/0365-water-and-jug-problem) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/gopichandkuru/DSA-Problems/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/gopichandkuru/DSA-Problems/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
