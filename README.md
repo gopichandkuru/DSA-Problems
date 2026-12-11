@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/gopichandkuru/DSA-Problems/tree/master/0204-count-primes) |
 | [1903-largest-odd-number-in-string](https://github.com/gopichandkuru/DSA-Problems/tree/master/1903-largest-odd-number-in-string) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/gopichandkuru/DSA-Problems/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2928-distribute-candies-among-children-i](https://github.com/gopichandkuru/DSA-Problems/tree/master/2928-distribute-candies-among-children-i) |
 ## Newton's Method
 |  |
 | ------- |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/gopichandkuru/DSA-Problems/tree/master/0204-count-primes) |
+| [2928-distribute-candies-among-children-i](https://github.com/gopichandkuru/DSA-Problems/tree/master/2928-distribute-candies-among-children-i) |
 ## Number Theory
 |  |
 | ------- |
@@ -117,4 +119,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0950-reveal-cards-in-increasing-order](https://github.com/gopichandkuru/DSA-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
+## Combinatorics
+|  |
+| ------- |
+| [2928-distribute-candies-among-children-i](https://github.com/gopichandkuru/DSA-Problems/tree/master/2928-distribute-candies-among-children-i) |
 <!---LeetCode Topics End-->
