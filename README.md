@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/gopichandkuru/DSA-Problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0151-reverse-words-in-a-string](https://github.com/gopichandkuru/DSA-Problems/tree/master/0151-reverse-words-in-a-string) |
+| [0205-isomorphic-strings](https://github.com/gopichandkuru/DSA-Problems/tree/master/0205-isomorphic-strings) |
 | [1768-merge-strings-alternately](https://github.com/gopichandkuru/DSA-Problems/tree/master/1768-merge-strings-alternately) |
 | [1903-largest-odd-number-in-string](https://github.com/gopichandkuru/DSA-Problems/tree/master/1903-largest-odd-number-in-string) |
 ## String Matching
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/gopichandkuru/DSA-Problems/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/gopichandkuru/DSA-Problems/tree/master/0229-majority-element-ii) |
 ## Sorting
 |  |
