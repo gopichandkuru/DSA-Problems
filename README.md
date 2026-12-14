@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0365-water-and-jug-problem](https://github.com/gopichandkuru/DSA-Problems/tree/master/0365-water-and-jug-problem) |
 | [1903-largest-odd-number-in-string](https://github.com/gopichandkuru/DSA-Problems/tree/master/1903-largest-odd-number-in-string) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/gopichandkuru/DSA-Problems/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2652-sum-multiples](https://github.com/gopichandkuru/DSA-Problems/tree/master/2652-sum-multiples) |
 | [2928-distribute-candies-among-children-i](https://github.com/gopichandkuru/DSA-Problems/tree/master/2928-distribute-candies-among-children-i) |
 ## Newton's Method
 |  |
