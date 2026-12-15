@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/gopichandkuru/DSA-Problems/tree/master/0229-majority-element-ii) |
 | [0724-find-pivot-index](https://github.com/gopichandkuru/DSA-Problems/tree/master/0724-find-pivot-index) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/gopichandkuru/DSA-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/gopichandkuru/DSA-Problems/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 ## Binary Search
 |  |
 | ------- |
