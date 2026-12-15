@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/gopichandkuru/DSA-Problems/tree/master/0724-find-pivot-index) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/gopichandkuru/DSA-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/gopichandkuru/DSA-Problems/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1672-richest-customer-wealth](https://github.com/gopichandkuru/DSA-Problems/tree/master/1672-richest-customer-wealth) |
 ## Binary Search
 |  |
 | ------- |
@@ -155,4 +156,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/gopichandkuru/DSA-Problems/tree/master/0365-water-and-jug-problem) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/gopichandkuru/DSA-Problems/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
