@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/gopichandkuru/DSA-Problems/tree/master/0152-maximum-product-subarray) |
 | [0204-count-primes](https://github.com/gopichandkuru/DSA-Problems/tree/master/0204-count-primes) |
 | [0229-majority-element-ii](https://github.com/gopichandkuru/DSA-Problems/tree/master/0229-majority-element-ii) |
+| [0347-top-k-frequent-elements](https://github.com/gopichandkuru/DSA-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0724-find-pivot-index](https://github.com/gopichandkuru/DSA-Problems/tree/master/0724-find-pivot-index) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/gopichandkuru/DSA-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/gopichandkuru/DSA-Problems/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -60,16 +61,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0205-isomorphic-strings](https://github.com/gopichandkuru/DSA-Problems/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/gopichandkuru/DSA-Problems/tree/master/0229-majority-element-ii) |
+| [0347-top-k-frequent-elements](https://github.com/gopichandkuru/DSA-Problems/tree/master/0347-top-k-frequent-elements) |
 ## Sorting
 |  |
 | ------- |
 | [0018-4sum](https://github.com/gopichandkuru/DSA-Problems/tree/master/0018-4sum) |
 | [0229-majority-element-ii](https://github.com/gopichandkuru/DSA-Problems/tree/master/0229-majority-element-ii) |
+| [0347-top-k-frequent-elements](https://github.com/gopichandkuru/DSA-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/gopichandkuru/DSA-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
 ## Counting
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/gopichandkuru/DSA-Problems/tree/master/0229-majority-element-ii) |
+| [0347-top-k-frequent-elements](https://github.com/gopichandkuru/DSA-Problems/tree/master/0347-top-k-frequent-elements) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -164,4 +168,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/gopichandkuru/DSA-Problems/tree/master/1672-richest-customer-wealth) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/gopichandkuru/DSA-Problems/tree/master/0347-top-k-frequent-elements) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/gopichandkuru/DSA-Problems/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/gopichandkuru/DSA-Problems/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/gopichandkuru/DSA-Problems/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
