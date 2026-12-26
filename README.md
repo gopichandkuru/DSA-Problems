@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0229-majority-element-ii](https://github.com/gopichandkuru/DSA-Problems/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/gopichandkuru/DSA-Problems/tree/master/0347-top-k-frequent-elements) |
+| [1603-design-parking-system](https://github.com/gopichandkuru/DSA-Problems/tree/master/1603-design-parking-system) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0950-reveal-cards-in-increasing-order](https://github.com/gopichandkuru/DSA-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
+| [1603-design-parking-system](https://github.com/gopichandkuru/DSA-Problems/tree/master/1603-design-parking-system) |
 ## Combinatorics
 |  |
 | ------- |
@@ -191,4 +193,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/gopichandkuru/DSA-Problems/tree/master/0050-powx-n) |
+## Design
+|  |
+| ------- |
+| [1603-design-parking-system](https://github.com/gopichandkuru/DSA-Problems/tree/master/1603-design-parking-system) |
 <!---LeetCode Topics End-->
