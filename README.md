@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/gopichandkuru/DSA-Problems/tree/master/0724-find-pivot-index) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/gopichandkuru/DSA-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/gopichandkuru/DSA-Problems/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1472-design-browser-history](https://github.com/gopichandkuru/DSA-Problems/tree/master/1472-design-browser-history) |
 | [1672-richest-customer-wealth](https://github.com/gopichandkuru/DSA-Problems/tree/master/1672-richest-customer-wealth) |
 | [2043-simple-bank-system](https://github.com/gopichandkuru/DSA-Problems/tree/master/2043-simple-bank-system) |
 | [2574-left-and-right-sum-differences](https://github.com/gopichandkuru/DSA-Problems/tree/master/2574-left-and-right-sum-differences) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [1472-design-browser-history](https://github.com/gopichandkuru/DSA-Problems/tree/master/1472-design-browser-history) |
 | [1603-design-parking-system](https://github.com/gopichandkuru/DSA-Problems/tree/master/1603-design-parking-system) |
 | [2043-simple-bank-system](https://github.com/gopichandkuru/DSA-Problems/tree/master/2043-simple-bank-system) |
 ## Database
@@ -212,4 +214,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0184-department-highest-salary](https://github.com/gopichandkuru/DSA-Problems/tree/master/0184-department-highest-salary) |
 | [0185-department-top-three-salaries](https://github.com/gopichandkuru/DSA-Problems/tree/master/0185-department-top-three-salaries) |
 | [1757-recyclable-and-low-fat-products](https://github.com/gopichandkuru/DSA-Problems/tree/master/1757-recyclable-and-low-fat-products) |
+## Linked List
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/gopichandkuru/DSA-Problems/tree/master/1472-design-browser-history) |
+## Stack
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/gopichandkuru/DSA-Problems/tree/master/1472-design-browser-history) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/gopichandkuru/DSA-Problems/tree/master/1472-design-browser-history) |
+## Data Stream
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/gopichandkuru/DSA-Problems/tree/master/1472-design-browser-history) |
 <!---LeetCode Topics End-->
