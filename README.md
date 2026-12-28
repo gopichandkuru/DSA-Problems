@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/gopichandkuru/DSA-Problems/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/gopichandkuru/DSA-Problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0151-reverse-words-in-a-string](https://github.com/gopichandkuru/DSA-Problems/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/gopichandkuru/DSA-Problems/tree/master/0205-isomorphic-strings) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/gopichandkuru/DSA-Problems/tree/master/0013-roman-to-integer) |
 | [0205-isomorphic-strings](https://github.com/gopichandkuru/DSA-Problems/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/gopichandkuru/DSA-Problems/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/gopichandkuru/DSA-Problems/tree/master/0347-top-k-frequent-elements) |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/gopichandkuru/DSA-Problems/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/gopichandkuru/DSA-Problems/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/gopichandkuru/DSA-Problems/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/gopichandkuru/DSA-Problems/tree/master/0204-count-primes) |
