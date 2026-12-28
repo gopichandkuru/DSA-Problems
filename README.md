@@ -204,4 +204,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1603-design-parking-system](https://github.com/gopichandkuru/DSA-Problems/tree/master/1603-design-parking-system) |
 | [2043-simple-bank-system](https://github.com/gopichandkuru/DSA-Problems/tree/master/2043-simple-bank-system) |
+## Database
+|  |
+| ------- |
+| [0184-department-highest-salary](https://github.com/gopichandkuru/DSA-Problems/tree/master/0184-department-highest-salary) |
 <!---LeetCode Topics End-->
