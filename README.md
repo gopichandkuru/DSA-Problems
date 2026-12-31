@@ -219,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0184-department-highest-salary](https://github.com/gopichandkuru/DSA-Problems/tree/master/0184-department-highest-salary) |
 | [0185-department-top-three-salaries](https://github.com/gopichandkuru/DSA-Problems/tree/master/0185-department-top-three-salaries) |
 | [0196-delete-duplicate-emails](https://github.com/gopichandkuru/DSA-Problems/tree/master/0196-delete-duplicate-emails) |
+| [0596-classes-with-at-least-5-students](https://github.com/gopichandkuru/DSA-Problems/tree/master/0596-classes-with-at-least-5-students) |
 | [0601-human-traffic-of-stadium](https://github.com/gopichandkuru/DSA-Problems/tree/master/0601-human-traffic-of-stadium) |
 | [1757-recyclable-and-low-fat-products](https://github.com/gopichandkuru/DSA-Problems/tree/master/1757-recyclable-and-low-fat-products) |
 ## Linked List
