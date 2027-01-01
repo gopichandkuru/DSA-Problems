@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/gopichandkuru/DSA-Problems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/gopichandkuru/DSA-Problems/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/gopichandkuru/DSA-Problems/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/gopichandkuru/DSA-Problems/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/gopichandkuru/DSA-Problems/tree/master/0367-valid-perfect-square) |
 ## Two Pointers
 |  |
@@ -242,4 +243,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/gopichandkuru/DSA-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/gopichandkuru/DSA-Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
